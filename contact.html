@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ota yhteyttä - Matin Venepaja</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Matin Venepaja</h1>
+        <nav>
+            <a href="index.html">Etusivu</a>
+            <a href="index.html#boats">Myytävät veneet</a>
+            <a href="contact.html" aria-current="page">Ota yhteyttä</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-page">
+            <h2>Ota yhteyttä</h2>
+
+            <p>Oletko kiinnostunut veneestä? Täytä alla oleva
+            lomake ja kerro meille, miten voimme auttaa.</p>
+
+            <form id="inquiry-form">
+
+                <label for="name">Nimi *</label>
+                <input type="text" id="name" name="name"
+                       minlength="2" autocomplete="name" required>
+
+                <label for="email">Sähköposti *</label>
+                <input type="email" id="email" name="email"
+                       autocomplete="email" required>
+
+                <label for="phone">Puhelinnumero (valinnainen)</label>
+                <input type="tel" id="phone" name="phone"
+                       autocomplete="tel">
+
+                <label for="boat">Kiinnostava vene *</label>
+                <select id="boat" name="boat" required>
+                    <option value="">Valitse vene</option>
+                    <option value="boat1">Terhi 475 Twin C</option>
+                    <option value="boat2">Buster Magnum CC</option>
+                    <option value="boat3">The Old Tug</option>
+                </select>
+
+                <label for="message">Viesti *</label>
+                <textarea id="message" name="message"
+                          rows="6" minlength="10" required></textarea>
+
+                <p>* Pakollinen kenttä</p>
+
+                <button type="submit" class="button">
+                    Lähetä viesti
+                </button>
+
+                <p id="form-status" role="status"></p>
+
+            </form>
+
+            <section class="contact-info">
+                <h2>Yhteystiedot</h2>
+                <p>Matin Venepaja</p>
+                <p>Sähköposti: info@matinvenepaja.example</p>
+                <p>Esimerkkisivusto – opiskelijaprojekti.</p>
+            </section>
+
+            <a href="index.html">Takaisin etusivulle</a>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Matin Venepaja</p>
+    </footer>
+
+</body>
+</html>
